@@ -16,7 +16,6 @@
       margin: 0;
       padding: 0;
     }
-
     header {
       background: linear-gradient(navy, rgb(17, 17, 65));
       text-align: center;
@@ -28,19 +27,16 @@
       top: 0;
       left: 0;
     }
-
     nav a {
       color: white;
       text-decoration: none;
       margin: 0 10px;
       font-weight: bold;
     }
-
     nav a:hover {
       color: yellow;
       font-size: 25px;
     }
-
     .card {
       background-color: white;
       border-radius: 15px;
@@ -48,7 +44,6 @@
       padding: 20px;
       margin: 20px;
     }
-
     aside {
       background: linear-gradient(navy, #008080);
       color: white;
@@ -60,7 +55,6 @@
       margin-right: 20px;
       box-shadow: 0 8px 20px rgba(0,0,0,0.25);
     }
-
     img {
       width: 150px;
       height: 150px;
@@ -77,22 +71,18 @@
       margin-top: 10px;
       border: 3px solid white;
     }
-
     table {
       border-collapse: collapse;
-      width: 75%;
+      width: 85%;
       text-align: center;
     }
-
     th, td {
       border: 1px solid white;
       padding: 10px;
     }
-
     h2 { 
       margin-top: 0; 
     }
-
     footer {
       background: linear-gradient(navy, rgb(17, 17, 65));
       text-align: center;
@@ -101,7 +91,6 @@
       clear: both;
       font-weight: bold;
     }
-
     input, textarea {   
       width: 70%; padding: 6px; 
     }
@@ -114,7 +103,6 @@
       gap: 20px;
       flex-wrap: wrap;
     }
-
     .cert {
       width: 350px;
       height: 270px;
@@ -150,7 +138,6 @@
     My goal is to become a skilled IT professional.
   </p>
 </div>
-
 <h2 id="education">🎓 Educational Details</h2>
 <div class="card" style="background: linear-gradient(#008080,#142b2b); color: white;">
   <table>
@@ -158,21 +145,25 @@
       <th>S.No</th>
       <th>Qualification</th>
       <th>Score</th>
+      <th>Institution</th>
     </tr>
     <tr>
       <td>1</td>
       <td>SSLC</td>
       <td>449 (school first)</td>
+      <td>GOVT Manbarai</td>
     </tr>
     <tr>
       <td>2</td>
       <td>HSC</td>
       <td>554 (class first)</td>
+      <td>Trichirappalli District Government Model School</td>
     </tr>
     <tr>
       <td>3</td>
       <td>B.Tech (IT)</td>
       <td>7.94 CGPA</td>
+      <td>Sri Venkateswara College of Engineering</td>
     </tr>
   </table>
 </div>
@@ -232,8 +223,9 @@
       <a href="https://www.linkedin.com/in/sandhiya-g-06941a329" target="_blank"><img src="link.jpg" class="size"></a></p>
   </aside>
   <div class="card" style="background: linear-gradient(#008080,#142b2b); color: white; float: right; width: 55%;">
-    <h2 id="contact">Contact Form</h2>
-    <form onsubmit="return check()">
+    <h2 id="contact">☎️ Contact Form</h2>
+    <form action="https://script.google.com/macros/s/AKfycbxiNMU3ZxnMKnOlx4cYnGzzKQaVM4hDrdPlf7-_hoFsYxqu6iovXnreuCjvUTSON_Sl/exec"
+      method="POST" onsubmit="return check()">
       <p>Name:<br><input type="text" id="name"></p>
       <p>Email:<br><input type="text" id="email"></p>
       <p>Your Query:<br><textarea id="query" rows="4" cols="30" placeholder="Write your query"></textarea></p>
